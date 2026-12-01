@@ -8,7 +8,7 @@
 
 HotShotBot: A simple AIML based Chat Bot written in C#
 
-Author: Vivek Yadav (www.shallvhack.com)
+Author: Vivek Yadav (https://vyndata.net)
 
 HotShotBot - An AIML Chat Bot written in C#.
 (http://hotshotbot.sourceforge.net/)
@@ -56,7 +56,7 @@ The Installer is created using Inno Setup Compiler (www.innosetup.com).
 
 ACKNOWLEDGEMENTS
 ----------------
-HotShotBot is a product of www.shallvhack.com
+HotShotBot is a product of Vyndata (formerly ShallVhack), https://vyndata.net
 It is also available at http://hotshotbot.sourceforge.net/
 
 HotShotBot's conversational back-end is provided by AIMLbot.dll
@@ -68,12 +68,8 @@ homepage at http://www.alicebot.org/.
 
 Contact Us:
 -----------
-Website: www.shallvhack.com
+Website: https://vyndata.net
 
-Twitter : www.twitter.com/shallvhack
-
-Facebook : www.facebook.com/shallvhack
-
-Github : https://github.com/shallvhack
+Github : https://github.com/vyndatahq
 
 LinkedIn : https://in.linkedin.com/in/vyvivekyadav04
