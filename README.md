@@ -56,7 +56,7 @@ The Installer is created using Inno Setup Compiler (www.innosetup.com).
 
 ACKNOWLEDGEMENTS
 ----------------
-HotShotBot is a product of Vyndata (formerly ShallVhack), https://vyndata.net
+HotShotBot is a product of Vyndata, https://vyndata.net
 It is also available at http://hotshotbot.sourceforge.net/
 
 HotShotBot's conversational back-end is provided by AIMLbot.dll
